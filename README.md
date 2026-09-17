@@ -2,7 +2,7 @@
 
 ### AI Enthusiast | Future Builder
 
-I'm a B.Tech Artificial Intelligence and Machine Learning student at **G.L Bajaj Institue Of Technology and Management** with a strong interest in **Artificial Intelligence, Large Language Models (LLMs), Machine Learning, Web Development, Computer Vision, and Intelligent Systems**.
+I'm a B.Tech Artificial Intelligence and Machine Learning student at **G.L Bajaj Institute Of Technology and Management** with a strong interest in **Artificial Intelligence, Large Language Models (LLMs), Machine Learning, Web Development, Computer Vision, and Intelligent Systems**.
 
 I enjoy building projects, contributing to open source, and exploring technologies that have the potential to solve real-world problems at scale.
 
