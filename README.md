@@ -71,7 +71,7 @@ I aim to build intelligent systems that create real-world impact and contribute 
 
 📧 Email: [srivastavaabhinav5158@gmail.com](mailto:srivastavaabhinav5158@gmail.com)
 
-💼 LinkedIn: [www.linkedin.com/in/abhinav-srivastava-84a074381/](https://www.linkedin.com/in/abhinav-srivastava-84a074381/)
+💼 LinkedIn: [abhinav-srivastava](https://www.linkedin.com/in/abhinav-srivastava-84a074381/)
 
 ---
 
